@@ -1,8 +1,20 @@
-This has information about our project.
-This is the code for our game called Brick Blaster.
-It uses a DE1-soC board with a VGA port to display the game on a monitor.
-The board also displays score, lives, level. It has the controls for the game as well as switch's to skip levels for demo purposes.
+# Brick Blaster – ECE 287 Final Project
+**Ben Wilkins and Simon Lang** · Miami University · Fall 2026
 
-The basis of the game is that there are a bunch of blocks in the air and you hit a ball with a paddle into them without letting the ball hit the ground.
-Once you break all the blocks without losing you move to the next level. Later levels are harder with different shapes and unbreakable blocks that sometimes give the ball a random bounce.
-It is on the more challengeing side of games but with some practice and learning how the ball bounces you can win this fun and addictive game.
+A brick-breaker game built entirely in Verilog on the DE1-SoC FPGA board, displayed on a VGA monitor at 640x480, 60 frames per second. It has 3 levels, unbreakable steel bricks, lives, and a score on the HEX displays.
+
+📄 **Full report:** [Project Wiki](https://github.com/wilkinsben/ECE-287-Final-Project/wiki)
+🎥 **Demo video:** [YouTube](https://youtu.be/pYN-nrVFado)
+
+## Files
+- `brick_blaster.v` – top module (wiring, score, pixel colors)
+- `vga_driver.v` – VGA timing
+- `paddle.v` – paddle movement
+- `ball.v` – ball movement and bouncing
+- `bricks.v` – level layouts and collisions
+- `game_fsm.v` – main game FSM
+- `seven_segment.v` – HEX display decoder
+- `brick_blaster.qpf / .qsf / .sdc` – Quartus project files
+
+## Controls
+KEY3 / KEY2 move the paddle · KEY1 launches the ball · KEY0 resets · SW9–SW8 pick the starting level
